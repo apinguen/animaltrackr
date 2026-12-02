@@ -1,5 +1,8 @@
 # animaltrackr
 A primarily 3d-printed turret capable of tracking, taking pictures of, and (eventually) identifying passing wildlife. Also has a watergun feature for anti bird/cat poop feature.  
+
+## If you want to learn more about this project I highly recommend you read the journal in this repository. + it has cat pictures :)
+
 Features:
  - 360 degree yaw/20ish degree pitch movement of the water squirter/camera
  - Motion tracking - Day/night picture taking
