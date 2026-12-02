@@ -320,6 +320,7 @@ Some other stuff like tests for all the components and LED feedback
 
 AI was used for parts of the code since I don't really have much experience with Python/Pis in general
 ![a71da407-73e1-4482-8138-aba9cc9e10dd](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUyNDcsInB1ciI6ImJsb2JfaWQifX0=--2e3613f23b7620bf3eebac7b7e9034e2e84e3058/a71da407-73e1-4482-8138-aba9cc9e10dd.jpg)
+[Note from me in 2 years: Nowadays I would be opposed to an AI picture like this and this wouldn't be in here, but I kept this for historical reasons.]
 Also yay hackatime exists for code so I can have precise hours tracked
 Time for BOM  
 
@@ -370,6 +371,5 @@ And I also discovered Ultra Librarian and SnapMagic, who did not end up having t
 ![cat-working-as-electrician-fixing-power-lines-tools-safety-gear-tabby-wearing-hard-hat-vest-repairs-downed-using-pliers-367092095](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTcxNTQsInB1ciI6ImJsb2JfaWQifX0=--81472ca01d30c86dd0a1d0cf6421d1aaf0f21956/cat-working-as-electrician-fixing-power-lines-tools-safety-gear-tabby-wearing-hard-hat-vest-repairs-downed-using-pliers-367092095.jpg)
 
 
-_at this point I don't really care if its ai generated; a cat's a cat_
   
 
